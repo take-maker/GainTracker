@@ -1,0 +1,5 @@
+{
+  "name": "GainTracker: AI Workout Planner",
+  "description": "An AI-powered application to generate personalized workout and diet plans. Input your profile and goals, and let Gemini API create a tailored weekly training schedule to help you achieve your fitness objectives.",
+  "requestFramePermissions": []
+}
